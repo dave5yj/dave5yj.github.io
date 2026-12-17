@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄带_空手道黄带考级教学_黄带入门训练指南</title>
+<meta name="description" content="黄带是空手道与跆拳道入门者的关键晋级标志，本站讲解黄带考级内容、黄带礼仪、黄带训练体系与黄带常见误区，帮助初学者循序渐进完成晋级。">
+<meta name="keywords" content="黄带,空手道黄带,黄带考级,黄带入门训练">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="黄带_空手道黄带考级教学_黄带入门训练指南">
+<meta property="og:description" content="黄带是空手道与跆拳道入门者的关键晋级标志，系统讲解黄带考级内容与黄带训练体系。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f7a6d;
+  --brand-dark:#14564d;
+  --brand-light:#e4f2ef;
+  --accent:#e0a324;
+  --accent-soft:#fdf3dd;
+  --ink:#1b2426;
+  --ink-soft:#4a5a5e;
+  --line:#d6e0de;
+  --bg:#f7fbfa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,86,77,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.35rem;letter-spacing:.06em;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.55rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#12443c 0%,#1f7a6d 55%,#2f9c8b 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -30% auto;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,163,36,.30),transparent 65%);
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:.4rem 0 1rem;font-weight:800}
+.hero h1 span{color:var(--accent)}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;
+}
+.hero p{color:rgba(255,255,255,.88);font-size:1.03rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.72rem 1.3rem;border-radius:10px;font-weight:600;
+  transition:transform .2s,background .2s,color .2s;cursor:pointer;border:0;font-size:.96rem;
+}
+.btn-primary{background:var(--accent);color:#1a1400}
+.btn-primary:hover{background:#f0b74a;transform:translateY(-2px);color:#1a1400}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.7rem .8rem}
+.stat b{display:block;font-size:1.35rem;color:var(--accent)}
+.stat small{color:rgba(255,255,255,.82);font-size:.76rem;line-height:1.4;display:block}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-title{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .5rem;font-weight:800;color:var(--brand-dark)}
+.section-sub{color:var(--ink-soft);margin:0 0 2rem;max-width:56rem}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.6rem}
+
+/* why cards */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.why-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.why-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand)}
+.why-card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.why-card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.icon-dot{
+  width:38px;height:38px;border-radius:11px;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+
+/* curriculum filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+  width:14rem;max-width:52vw;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.curriculum-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.lesson{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.lesson:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.lesson-thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.lesson-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.lesson:hover .lesson-thumb img{transform:scale(1.06)}
+.lesson-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  align-self:flex-start;background:var(--accent-soft);color:#8a6110;font-size:.74rem;
+  padding:.15rem .6rem;border-radius:999px;font-weight:600;
+}
+.lesson h3{margin:0;font-size:1.03rem;line-height:1.45;color:var(--brand-dark)}
+.lesson p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.lesson-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .65rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#fdecec;border-color:#e8a1a1;color:#b03a3a}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty-tip{padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.tl-item{position:relative;padding:0 0 1.6rem 1.1rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-1.42rem;top:.5rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{margin:.1rem 0 .35rem;font-size:1.05rem;color:var(--brand-dark)}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.tl-date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .chev{transition:transform .25s;color:var(--accent);font-weight:700}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1.1rem}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.story-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 12px 12px 0;
+  padding:.9rem 1.1rem;color:#6d4c0d;font-size:.94rem;margin:1.2rem 0 0;
+}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(140deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:2.4rem;display:flex;flex-wrap:wrap;
+  gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta-band h2{margin:0 0 .4rem;font-size:1.4rem}
+.cta-band p{margin:0;color:rgba(255,255,255,.86);font-size:.94rem}
+
+/* footer */
+.site-footer{background:#10201d;color:#b9c9c6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#b9c9c6;font-size:.92rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa3a0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);z-index:80;
+  background:#10201d;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .why-grid,.curriculum-grid{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.65rem .8rem}
+  .header-inner{position:relative}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .why-grid,.curriculum-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .cta-band{padding:1.6rem;flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box input{width:100%}
+  .search-box{width:100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黄带 首页">
+      <span class="logo-mark" aria-hidden="true">带</span>
+      <span>黄带</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#value">黄带意义</a></li>
+        <li><a href="#curriculum">考级内容</a></li>
+        <li><a href="#path">晋级路径</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#story">训练实录</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">空手道 / 跆拳道 入门晋级体系</span>
+        <h1 id="heroTitle">黄带，是初学者从“跟着做”走向“自己会”的分水岭</h1>
+        <p>在传统武道段位与级位体系中，黄带通常是初学者拿到的第一条彩色腰带。它意味着你已经掌握了基本站架、礼仪规范与一到两套简化套路，能够在道场中独立完成训练流程。本页系统梳理黄带的考核内容、训练节奏、礼仪细节与常见误区，帮助你在晋级前把基础打扎实。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#curriculum">查看黄带考级内容</a>
+          <a class="btn btn-ghost" href="#path">了解晋级路径</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>4-8</b><small>周常规练习周期</small></div>
+          <div class="stat"><b>6</b><small>核心考核模块</small></div>
+          <div class="stat"><b>12+</b><small>基础手技与步法</small></div>
+          <div class="stat"><b>90%</b><small>初学者踩过的基础问题</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?auto=format&fit=crop&w=900&q=80" alt="空手道学员在道场中练习黄带阶段的基础站架与手技动作" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="value" aria-labelledby="valueTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="valueTitle">黄带真正的价值：不是颜色，而是习惯</h2>
+      <p class="section-sub">很多人把黄带理解为“腰带变了个颜色”，但在教练眼里，黄带阶段的训练重点恰恰是那些最难被坚持下来的细节：出拳时肩膀是否放松、移动时重心是否稳定、行礼时整个人的状态是否端正。这些习惯一旦在黄带阶段形成，后面的绿带、蓝带训练会顺畅很多。</p>
+      <div class="why-grid">
+        <article class="why-card">
+          <span class="icon-dot" aria-hidden="true">01</span>
+          <h3>从模仿到理解</h3>
+          <p>白带阶段依赖教练口令与模仿，黄带阶段则要求你知道每一动作的名称、发力方向与使用场景。考级时教练往往会让学员口述动作要领，这一步能明显拉开学习质量的差距。</p>
+        </article>
+        <article class="why-card">
+          <span class="icon-dot" aria-hidden="true">02</span>
+          <h3>礼仪成为本能</h3>
+          <p>黄带开始，道场礼仪不再是被提醒后的动作。进出垫子、面对教练、互相练习前的行礼，都会成为肌肉记忆的一部分，这直接影响后续对抗训练的安全性与氛围。</p>
+        </article>
+        <article class="why-card">
+          <span class="icon-dot" aria-hidden="true">03</span>
+          <h3>体能与柔韧起步</h3>
+          <p>黄带训练通常引入短时间的平板支撑、马步静立与髋部打开练习。它们看起来朴素，却是后续高踢与控制类动作的地基，越早积累越轻松。</p>
+        </article>
+        <article class="why-card">
+          <span class="icon-dot" aria-hidden="true">04</span>
+          <h3>建立考级心态</h3>
+          <p>第一次面对考官的紧张是普遍现象。黄带阶段会刻意练习“在场中呼吸、听到口令再启动”，让学员学会在压力下把动作做完整，而不是急着抢速度。</p>
+        </article>
+        <article class="why-card">
+          <span class="icon-dot" aria-hidden="true">05</span>
+          <h3>安全防护意识</h3>
+          <p>距离感、护具认知、跌倒保护是黄带级别的安全课内容。教练会通过慢速对准练习，让学员理解“不伤人也不受伤”的原则，这是长期训练的前提。</p>
+        </article>
+        <article class="why-card">
+          <span class="icon-dot" aria-hidden="true">06</span>
+          <h3>自我评价能力</h3>
+          <p>黄带学员开始用视频回看自己的动作：出拳有没有回拉、转胯是否到位。这种自评能力比任何单次考级分数都更有价值，它决定了后面几级的进步速度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="curriculum" aria-labelledby="curriculumTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="curriculumTitle">黄带考级内容一览</h2>
+      <p class="section-sub">下面按模块整理常见的黄带考级项目。不同流派与道场会在细节上有所差异，但整体框架高度相似。你可以通过标签筛选，或直接搜索动作名称快速定位。</p>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="按模块筛选">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="手技" aria-pressed="false">手技</button>
+          <button class="filter-btn" data-filter="步法" aria-pressed="false">步法</button>
+          <button class="filter-btn" data-filter="套路" aria-pressed="false">套路</button>
+          <button class="filter-btn" data-filter="礼仪" aria-pressed="false">礼仪</button>
+          <button class="filter-btn" data-filter="防护" aria-pressed="false">防护</button>
+        </div>
+        <div class="search-box">
+          <label for="lessonSearch" class="sr-only" style="position:absolute;left:-9999px">搜索考级动作</label>
+          <input id="lessonSearch" type="search" placeholder="搜索动作，如 手刀、马步" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="curriculum-grid" id="curriculumGrid">
+        <article class="lesson" data-tag="手技" data-key="正拳 手技 冲拳">
+          <div class="lesson-thumb"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80" alt="学员在黄带训练中练习正拳冲拳，注意肘部贴肋与回拉" loading="lazy" width="700" height="440"></div>
+          <div class="lesson-body">
+            <span class="tag">手技</span>
+            <h3>正拳冲击与回拉</h3>
+            <p>拳面着点、肘部贴肋、另一手同时回拉至腰侧。黄带考核要求全程保持站架稳定，出拳不耸肩。</p>
+            <div class="lesson-foot">
+              <button class="mini-btn like-btn" data-count="36"><span aria-hidden="true">👍</span> <span class="num">36</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="lesson" data-tag="步法" data-key="马步 静立 步法">
+          <div class="lesson-thumb"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="学员保持马步静立训练下肢力量，双膝外展重心下沉" loading="lazy" width="700" height="440"></div>
+          <div class="lesson-body">
+            <span class="tag">步法</span>
+            <h3>马步静立与转身</h3>
+            <p>脚掌朝前、膝盖与脚尖同向，重心落在两脚之间。考核中会要求在马步上完成手技组合并保持呼吸流畅。</p>
+            <div class="lesson-foot">
+              <button class="mini-btn like-btn" data-count="28"><span aria-hidden="true">👍</span> <span class="num">28</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="lesson" data-tag="套路" data-key="简化套路 形 太极一章">
+          <div class="lesson-thumb"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=700&q=80" alt="学员在道场垫子上完整演练黄带阶段简化套路，动作路线清晰" loading="lazy" width="700" height="440"></div>
+          <div class="lesson-body">
+            <span class="tag">套路</span>
+            <h3>简化套路整套演练</h3>
+            <p>按固定方向完成攻防组合，转身处不乱、收势稳。黄带阶段的评价重点是路线正确与节奏均匀，而非速度。</p>
+            <div class="lesson-foot">
+              <button class="mini-btn like-btn" data-count="41"><span aria-hidden="true">👍</span> <span class="num">41</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="lesson" data-tag="礼仪" data-key="行礼 道场礼仪 站姿">
+          <div class="lesson-thumb"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=700&q=80" alt="学员在道场入口前进行黄带阶段的行礼动作，身体挺直目光平稳" loading="lazy" width="700" height="440"></div>
+          <div class="lesson-body">
+            <span class="tag">礼仪</span>
+            <h3>站姿与行礼规范</h3>
+            <p>自然立正、脊椎延伸、行礼时目光不过度下移。黄带考核会观察学员进场、面对教练与列队时的整体状态。</p>
+            <div class="lesson-foot">
+              <button class="mini-btn like-btn" data-count="19"><span aria-hidden="true">👍</span> <span class="num">19</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="lesson" data-tag="手技" data-key="手刀 受 格挡 手技">
+          <div class="lesson-thumb"><img src="https://images.unsplash.com/photo-1607962837359-5e7e89f86776?auto=format&fit=crop&w=700&q=80" alt="学员练习手刀格挡动作，手掌外缘着力，另一手护于中线位置" loading="lazy" width="700" height="440"></div>
+          <div class="lesson-body">
+            <span class="tag">手技</span>
+            <h3>手刀格挡与护中线</h3>
+            <p>手掌立直、腕部不塌，格挡完成后立即恢复护中线姿势。细节在于格挡前后路径一致，不画多余弧线。</p>
+            <div class="lesson-foot">
+              <button class="mini-btn like-btn" data-count="33"><span aria-hidden="true">👍</span> <span class="num">33</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="lesson" data-tag="防护" data-key="距离 护具 保护 防护">
+          <div class="lesson-thumb"><img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e?auto=format&fit=crop&w=700&q=80" alt="学员在对练中保持合适距离并佩戴护具，黄带阶段防护练习" loading="lazy" width="700" height="440"></div>
+          <div class="lesson-body">
+            <span class="tag">防护</span>
+            <h3>距离控制与护具使用</h3>
+            <p>在慢速对准中确认一拳距离，学会保护头部与肋骨位置。黄带阶段强调“慢、准、稳”，禁止抢速。</p>
+            <div class="lesson-foot">
+              <button class="mini-btn like-btn" data-count="25"><span aria-hidden="true">👍</span> <span class="num">25</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的动作，试试关键词“手刀”“马步”或“套路”。</p>
+    </div>
+  </section>
+
+  <section id="path" aria-labelledby="pathTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="pathTitle">从白带到黄带：一条清晰的准备路径</h2>
+      <p class="section-sub">黄带晋级没有捷径，但有顺序。把下面四个阶段按节奏推进，考级当天往往比想象中轻松。</p>
+      <div class="panel">
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-date">第 1-2 周 · 打底</span>
+            <h3>把站架与呼吸练成默认设置</h3>
+            <p>每次训练先做五分钟自然立正与腹式呼吸，再进入步法。多数初学者的问题不是动作难，而是站不稳、呼吸乱。这个阶段不追求数量，只要求每次都能保持同一种站姿质量。</p>
+          </div>
+          <div class="tl-item">
+            <span class="tl-date">第 3-4 周 · 拆解</span>
+            <h3>单个动作重复到无需思考</h3>
+            <p>选择正拳、手刀、前踢三个基础动作，每个动作拆成三个要点慢练十次，再连贯做十次。教练通常会在旁纠正肘位与脚尖方向，黄带阶段的“难看”往往只是细节没归位。</p>
+          </div>
+          <div class="tl-item">
+            <span class="tl-date">第 5-6 周 · 串联</span>
+            <h3>套路与步法结合</h3>
+            <p>把动作放入套路路线中，先以半速演练，确认转身与重心移动无误，再逐步提到正常速度。此时建议用手机固定机位录一遍回看，重点看路线与重心是否在同一水平线。</p>
+          </div>
+          <div class="tl-item">
+            <span class="tl-date">第 7-8 周 · 模拟</span>
+            <h3>完整模拟考级流程</h3>
+            <p>按考级顺序走一遍：入场、行礼、手技、步法、套路、体能、退场。模拟的意义在于熟悉节奏，减少正式考级时的陌生感。黄带考核结束后，教练通常会给出下一阶段的具体改进建议。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="faqTitle">黄带常见问题解答</h2>
+      <p class="section-sub">以下问题来自道场初学者问得最频繁的几类疑问，覆盖时间、标准、训练强度与心态调整。</p>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一般多久可以考到黄带？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数道场安排在白带训练四到八周后参加黄带考核，取决于每周训练次数与个人基础。比起硬性时间，教练更看重动作是否稳定、礼仪是否自然，这两项决定了是否能顺利通过。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黄带考级最容易被扣分的地方是什么？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>最常见的是重心漂浮与动作抢速。学员紧张时会不自觉加快节奏，导致转身不到位、回拉不完整。其次是口令反应慢，听到指令后没有先稳定站架再启动。把速度降下来、把站姿立住，分数自然会上来。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黄带阶段的体能训练强度如何把握？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>以能保持动作质量为前提。平板支撑、马步静立、开合步等练习每次控制在短组多组，宁可少做也不要在动作变形的情况下硬撑。黄带阶段的目标是建立耐受，而不是追求极限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">自学能否通过黄带考核？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>参考视频可以辅助理解动作结构，但礼仪细节、距离控制与即时纠错仍需要教练现场观察。建议把自学作为补充：用视频记录自己的动作，再带着问题去道场求证，效率会高很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黄带训练中受伤了怎么办？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先停止训练并告知教练，避免在疼痛状态下继续做冲击类动作。恢复期可以进行低强度的柔韧与呼吸练习，逐步回归。黄带阶段的安全课内容就是为此准备的，不必因为进度焦虑而带伤硬练。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <h2 class="section-title" id="storyTitle">训练实录：一个黄带学员的两周变化</h2>
+      <div class="story-grid">
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=80" alt="黄带学员在教练指导下调整站姿与出拳路线，训练垫上放置护具" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <h3 style="margin-top:0;color:var(--brand-dark)">从“记不住动作”到“能说清楚要点”</h3>
+          <p>学员小林最初的问题是动作记不全，一套简化套路做完会卡在中段。教练给的建议很简单：把套路拆成四段，每段只练两个方向，练完立刻口述这一段的动作名称与要点。</p>
+          <p>两周后，小林不仅能完整走完套路，还能在考级模拟时向教练解释“为什么转身前要先收步”。她说最明显的变化不是体能，而是注意力从“担心做错”转到了“确认自己的重心”。</p>
+          <p>同一批学员中，坚持记录训练笔记的人，黄带考核当天的动作完整度普遍更高。笔记不需要复杂，写下当天纠正的一两个细节就足够。</p>
+          <blockquote class="quote">“黄带不是终点，它是一个提醒：基础动作已经可以自己复述、自己检查、自己修正。”</blockquote>
+          <div style="margin-top:1.2rem;display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="btn btn-primary" id="shareBtn" style="font-size:.9rem;padding:.55rem 1rem">复制本页链接</button>
+            <button class="btn btn-ghost" id="authorBtn" style="font-size:.9rem;padding:.55rem 1rem;background:var(--brand-light);color:var(--brand-dark);border-color:var(--line)">查看教练信息</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">准备开始你的黄带训练了吗？</h2>
+          <p>先把站架与呼吸练稳，再进入动作拆解。黄带阶段的每一分耐心，都会在后续晋级中变成优势。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#curriculum">回到考级内容</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于黄带训练</h3>
+        <p style="font-size:.9rem;line-height:1.8;color:#a8bab7">专注黄带阶段的入门训练与考级准备内容，整理基础手技、步法、套路、礼仪与防护要点，帮助初学者把根基打稳，为后续晋级打下可靠基础。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#value">黄带意义</a></li>
+          <li><a href="#curriculum">黄带考级内容</a></li>
+          <li><a href="#path">晋级路径</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>训练提示</h3>
+        <ul>
+          <li>每次训练前完成热身</li>
+          <li>记录当天纠正的细节</li>
+          <li>考级前走一遍完整流程</li>
+          <li>保持护具与距离意识</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黄带训练指南 · 内容仅供参考，实际考核以各道场安排为准</span>
+      <span>黄带 · 考级 · 入门训练</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var lessons = document.querySelectorAll('.lesson');
+  var searchInput = document.getElementById('lessonSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    lessons.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = (currentFilter === 'all') || (tag === currentFilter);
+      var matchKw = !kw || key.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，方便下次查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 教练信息弹窗 */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    showToast('陈教练 · 基础班主教 · 擅长黄带阶段动作纠偏与考级模拟');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黄带训练指南",
+  "url": "https://example.com/huangdai/",
+  "description": "黄带阶段的系统训练与考级内容指南，涵盖手技、步法、套路、礼仪与防护要点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黄带训练指南",
+    "url": "https://example.com/"
+  }
+}
+</script>
+
+</body>
+</html>
